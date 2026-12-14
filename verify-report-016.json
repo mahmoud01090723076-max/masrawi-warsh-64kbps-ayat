@@ -1,0 +1,53 @@
+{
+ "pages": [
+  267,
+  281
+ ],
+ "total_master_s": 3210.035,
+ "files_total": 129,
+ "sum_files_dur_s": 3210.049,
+ "expected_sum_s": 3210.035,
+ "sum_diff_s": 0.014,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 125,
+  "madd": 2,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "016067",
+   1686.36
+  ],
+  [
+   "016122",
+   3155.853
+  ]
+ ],
+ "notes": [
+  "016000 basmalah at 94.25 s into page 267, right after the end of surah 015",
+  "016109 fell out of the page-279 transcript; page 279 s 148.64-186.99 re-transcribed with no_speech_threshold=None and the ayah was recovered (6/7 words, 10.66 s)",
+  "016002 (10/18, 33.6 s) and 016039 (3/11, 17.2 s) keep low text coverage but their windows are bounded by neighbours and the durations are plausible"
+ ],
+ "surahs": {
+  "016": {
+   "name_ar": "النحل",
+   "ayahs": 128,
+   "files": 129,
+   "first": "016000",
+   "last": "016128",
+   "sum_dur_s": 3210.049,
+   "span_s": 3210.035
+  }
+ },
+ "verification": {
+  "files": 129,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -9.9,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.273
+ }
+}
