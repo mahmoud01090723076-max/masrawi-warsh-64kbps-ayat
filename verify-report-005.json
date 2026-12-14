@@ -1,0 +1,52 @@
+{
+ "pages": [
+  106,
+  127
+ ],
+ "total_master_s": 4838.858,
+ "files_total": 123,
+ "sum_files_dur_s": 4838.871,
+ "expected_sum_s": 4838.858,
+ "sum_diff_s": 0.012,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 119,
+  "madd": 2,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "005075",
+   3240.211
+  ],
+  [
+   "005121",
+   4858.22
+  ]
+ ],
+ "notes": [
+  "005000 basmalah detected at 78.771 s into page 106, immediately after the end of surah 004",
+  "Warsh madani-last counts surah 5 as 122 ayahs; last file 005122 ends at page 127"
+ ],
+ "surahs": {
+  "005": {
+   "name_ar": "المائدة",
+   "ayahs": 122,
+   "files": 123,
+   "first": "005000",
+   "last": "005122",
+   "sum_dur_s": 4838.871,
+   "span_s": 4838.858
+  }
+ },
+ "verification": {
+  "files": 123,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -10.7,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.6
+ }
+}
