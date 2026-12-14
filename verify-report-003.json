@@ -1,0 +1,56 @@
+{
+ "pages": [
+  50,
+  76
+ ],
+ "total_master_s": 5888.653,
+ "files_total": 201,
+ "sum_files_dur_s": 5888.664,
+ "expected_sum_s": 5888.653,
+ "sum_diff_s": 0.011,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 196,
+  "madd": 3,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "003074",
+   2118.32
+  ],
+  [
+   "003145",
+   4095.509
+  ],
+  [
+   "003185",
+   5371.308
+  ]
+ ],
+ "basmalah_note": "003000 detected in the master at the head of page 50 (0.000-5.400 s)",
+ "surahs": {
+  "003": {
+   "name_ar": "آل عمران",
+   "ayahs": 200,
+   "files": 201,
+   "first": "003000",
+   "last": "003200",
+   "sum_dur_s": 5888.664,
+   "span_s": 5888.653
+  }
+ },
+ "verification": {
+  "files": 201,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -10.9,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.545,
+  "recovered": [
+   "003181 (page 74 head re-transcribed with no_speech_threshold=None)"
+  ]
+ }
+}
