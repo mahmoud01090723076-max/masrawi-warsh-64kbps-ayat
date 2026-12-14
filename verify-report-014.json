@@ -1,0 +1,64 @@
+{
+ "pages": [
+  255,
+  261
+ ],
+ "total_master_s": 1497.723,
+ "files_total": 55,
+ "sum_files_dur_s": 1497.727,
+ "expected_sum_s": 1497.723,
+ "sum_diff_s": 0.004,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 48,
+  "madd": 5,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "014009",
+   226.239
+  ],
+  [
+   "014029",
+   908.998
+  ],
+  [
+   "014034",
+   1018.618
+  ],
+  [
+   "014037",
+   1101.724
+  ],
+  [
+   "014049",
+   1409.323
+  ]
+ ],
+ "notes": [
+  "014000 basmalah at 21.17 s into page 255, right after the end of surah 013",
+  "Warsh madani-last counts surah 14 as 54 ayahs; last file 014054 ends on page 261"
+ ],
+ "surahs": {
+  "014": {
+   "name_ar": "إبراهيم",
+   "ayahs": 54,
+   "files": 55,
+   "first": "014000",
+   "last": "014054",
+   "sum_dur_s": 1497.727,
+   "span_s": 1497.723
+  }
+ },
+ "verification": {
+  "files": 55,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -9.9,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.75
+ }
+}
