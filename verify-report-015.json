@@ -1,0 +1,62 @@
+{
+ "pages": [
+  262,
+  267
+ ],
+ "total_master_s": 1256.215,
+ "files_total": 100,
+ "sum_files_dur_s": 1256.225,
+ "expected_sum_s": 1256.215,
+ "sum_diff_s": 0.01,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 94,
+  "madd": 4,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "015018",
+   219.118
+  ],
+  [
+   "015039",
+   502.726
+  ],
+  [
+   "015058",
+   728.442
+  ],
+  [
+   "015096",
+   1206.434
+  ]
+ ],
+ "notes": [
+  "015000 basmalah at the head of page 262",
+  "015001 includes the muqatta'at 'الر' inside the ayah (Warsh counting), no separate letter cut needed",
+  "015070 text coverage 2/5: short ayah, whisper drops words; its window 902.46-912.37 s (9.91 s) is bounded by 015069/015071 and plausible, kept as is",
+  "016000 basmalah detected at 1256.21 s for the 016 build"
+ ],
+ "surahs": {
+  "015": {
+   "name_ar": "الحجر",
+   "ayahs": 99,
+   "files": 100,
+   "first": "015000",
+   "last": "015099",
+   "sum_dur_s": 1256.225,
+   "span_s": 1256.215
+  }
+ },
+ "verification": {
+  "files": 100,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -9.9,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.4
+ }
+}
