@@ -1,0 +1,53 @@
+{
+ "pages": [
+  249,
+  255
+ ],
+ "total_master_s": 1445.989,
+ "files_total": 45,
+ "sum_files_dur_s": 1445.99,
+ "expected_sum_s": 1445.989,
+ "sum_diff_s": 0.001,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 41,
+  "madd": 2,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "013013",
+   410.215
+  ],
+  [
+   "013024",
+   762.017
+  ]
+ ],
+ "notes": [
+  "013000 basmalah at the head of page 249 (0.000-6.050 s)",
+  "013001 includes the muqatta'at 'المر' inside the ayah (Warsh madani-last counts it inside ayah 1), so no separate letter split was needed",
+  "surah 14 basmalah (014000) was detected at 1445.99 s and left for the 014 build"
+ ],
+ "surahs": {
+  "013": {
+   "name_ar": "الرعد",
+   "ayahs": 44,
+   "files": 45,
+   "first": "013000",
+   "last": "013044",
+   "sum_dur_s": 1445.99,
+   "span_s": 1445.989
+  }
+ },
+ "verification": {
+  "files": 45,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -10.5,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.636
+ }
+}
