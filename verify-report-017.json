@@ -1,0 +1,53 @@
+{
+ "pages": [
+  281,
+  293
+ ],
+ "total_master_s": 2544.238,
+ "files_total": 111,
+ "sum_files_dur_s": 2544.246,
+ "expected_sum_s": 2544.238,
+ "sum_diff_s": 0.008,
+ "cut_rule": "acoustic pause detection on the decoded page audio (quiet run >= 0.08 s below page median - 9 dB) nearest the ASR word-gap midpoint, window -0.15 s .. +0.45 s; continuous madd -> lowest-energy point in the window",
+ "cut_modes": {
+  "pause": 107,
+  "madd": 2,
+  "basmalah": 1
+ },
+ "madd_boundaries_abs_s": [
+  [
+   "017084",
+   2108.088
+  ],
+  [
+   "017101",
+   2510.099
+  ]
+ ],
+ "notes": [
+  "017000 basmalah at 208.91 s into page 281, right after the end of surah 016",
+  "017098 recovered by re-transcribing page 292 s 41.27-72.73 with no_speech_threshold=None",
+  "018000 basmalah detected at 2753.14 s (out of scope, left for the 018 line)"
+ ],
+ "surahs": {
+  "017": {
+   "name_ar": "الإسراء",
+   "ayahs": 110,
+   "files": 111,
+   "first": "017000",
+   "last": "017110",
+   "sum_dur_s": 2544.246,
+   "span_s": 2544.238
+  }
+ },
+ "verification": {
+  "files": 111,
+  "lufs_all": -19.0,
+  "lufs_tol": 0.1,
+  "tp_max": -9.9,
+  "tp_limit": -1.1,
+  "clipped": 0,
+  "zero_byte": 0,
+  "min_cov_ratio": 0.6
+ }
+}
