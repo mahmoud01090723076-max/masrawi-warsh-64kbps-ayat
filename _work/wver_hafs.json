@@ -1,0 +1,1826 @@
+{
+ "047000": {
+  "key": "047000",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047001": {
+  "key": "047001",
+  "kind": "pass",
+  "recall": 0.875,
+  "extras": [
+   "امالون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047002": {
+  "key": "047002",
+  "kind": "pass",
+  "recall": 0.944,
+  "extras": [
+   "الله",
+   "نوم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047003": {
+  "key": "047003",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047004": {
+  "key": "047004",
+  "kind": "pass",
+  "recall": 0.947,
+  "extras": [
+   "لكي",
+   "في",
+   "ذا",
+   "ان",
+   "او",
+   "لن"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035000": {
+  "key": "035000",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056000": {
+  "key": "056000",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035001": {
+  "key": "035001",
+  "kind": "pass",
+  "recall": 0.958,
+  "extras": [
+   "الغرا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056001": {
+  "key": "056001",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056002": {
+  "key": "056002",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "لي",
+   "هكذا",
+   "بها"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056003": {
+  "key": "056003",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "دون",
+   "رو",
+   "رو",
+   "رو",
+   "رو",
+   "رو"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047005": {
+  "key": "047005",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "سايا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056004": {
+  "key": "056004",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "الي",
+   "رضورا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056005": {
+  "key": "056005",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "تنن"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047006": {
+  "key": "047006",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "اعلي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056006": {
+  "key": "056006",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "بذ"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047007": {
+  "key": "047007",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "اين"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056007": {
+  "key": "056007",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "و",
+   "سلاته"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035002": {
+  "key": "035002",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056008": {
+  "key": "056008",
+  "kind": "transcription",
+  "recall": 0.4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047008": {
+  "key": "047008",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056009": {
+  "key": "056009",
+  "kind": "transcription",
+  "recall": 0.4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047009": {
+  "key": "047009",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035003": {
+  "key": "035003",
+  "kind": "pass",
+  "recall": 0.952,
+  "extras": [
+   "ايو",
+   "ناتف"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056010": {
+  "key": "056010",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "و",
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047010": {
+  "key": "047010",
+  "kind": "pass",
+  "recall": 0.938,
+  "extras": [
+   "فيوم",
+   "ضروا",
+   "ولي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056011": {
+  "key": "056011",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "ولا",
+   "يكن",
+   "عبون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056012": {
+  "key": "056012",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056013": {
+  "key": "056013",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "ثلاثم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056014": {
+  "key": "056014",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047011": {
+  "key": "047011",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035004": {
+  "key": "035004",
+  "kind": "pass",
+  "recall": 0.909,
+  "extras": [
+   "يكذيهم",
+   "دي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056015": {
+  "key": "056015",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "مو",
+   "بنا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056016": {
+  "key": "056016",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047012": {
+  "key": "047012",
+  "kind": "pass",
+  "recall": 0.909,
+  "extras": [
+   "لنار",
+   "تقول"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056017": {
+  "key": "056017",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "ويلا",
+   "نمو"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035005": {
+  "key": "035005",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "يا",
+   "ان",
+   "نكون",
+   "ان",
+   "نكون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056018": {
+  "key": "056018",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056019": {
+  "key": "056019",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035006": {
+  "key": "035006",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056020": {
+  "key": "056020",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "هاتن",
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047013": {
+  "key": "047013",
+  "kind": "pass",
+  "recall": 0.929,
+  "extras": [
+   "وتم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056021": {
+  "key": "056021",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "و",
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056022": {
+  "key": "056022",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "نريد"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035007": {
+  "key": "035007",
+  "kind": "pass",
+  "recall": 0.846,
+  "extras": [
+   "عمر",
+   "اوثرتوا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056023": {
+  "key": "056023",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056024": {
+  "key": "056024",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047014": {
+  "key": "047014",
+  "kind": "pass",
+  "recall": 0.846,
+  "extras": [
+   "مر",
+   "لو",
+   "اول"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056025": {
+  "key": "056025",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [
+   "له",
+   "من",
+   "الله"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035008": {
+  "key": "035008",
+  "kind": "pass",
+  "recall": 0.92,
+  "extras": [
+   "في",
+   "مم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056026": {
+  "key": "056026",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056027": {
+  "key": "056027",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047015": {
+  "key": "047015",
+  "kind": "pass",
+  "recall": 0.955,
+  "extras": [
+   "ان",
+   "رم",
+   "رم",
+   "يا",
+   "اولم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056028": {
+  "key": "056028",
+  "kind": "transcription",
+  "recall": 0.333,
+  "extras": [
+   "فانس",
+   "تريم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056029": {
+  "key": "056029",
+  "kind": "cut_defect",
+  "recall": 0.5,
+  "extras": [
+   "في",
+   "مالبود"
+  ],
+  "leak_prev": [
+   "في"
+  ],
+  "leak_next": []
+ },
+ "056030": {
+  "key": "056030",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056031": {
+  "key": "056031",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "اما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035009": {
+  "key": "035009",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056032": {
+  "key": "056032",
+  "kind": "transcription",
+  "recall": 0.0,
+  "extras": [
+   "وفاق",
+   "يتنك",
+   "في",
+   "را"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056033": {
+  "key": "056033",
+  "kind": "transcription",
+  "recall": 0.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056034": {
+  "key": "056034",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "النار",
+   "فنوي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056035": {
+  "key": "056035",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "ان",
+   "شتنا",
+   "ونه"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035010": {
+  "key": "035010",
+  "kind": "pass",
+  "recall": 0.917,
+  "extras": [
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056036": {
+  "key": "056036",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "نحب"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056037": {
+  "key": "056037",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "روبه"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056038": {
+  "key": "056038",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047016": {
+  "key": "047016",
+  "kind": "pass",
+  "recall": 0.958,
+  "extras": [
+   "ما",
+   "بلا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056039": {
+  "key": "056039",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "تلتم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056040": {
+  "key": "056040",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056041": {
+  "key": "056041",
+  "kind": "transcription",
+  "recall": 0.4,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035011": {
+  "key": "035011",
+  "kind": "pass",
+  "recall": 0.971,
+  "extras": [
+   "والس"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056042": {
+  "key": "056042",
+  "kind": "cut_defect",
+  "recall": 0.667,
+  "extras": [
+   "فان",
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": [
+   "من"
+  ]
+ },
+ "056043": {
+  "key": "056043",
+  "kind": "transcription",
+  "recall": 0.333,
+  "extras": [
+   "وضنه",
+   "يحب"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047017": {
+  "key": "047017",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "حتي",
+   "ذاوزا",
+   "داوموا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056044": {
+  "key": "056044",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056045": {
+  "key": "056045",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047018": {
+  "key": "047018",
+  "kind": "pass",
+  "recall": 0.933,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056046": {
+  "key": "056046",
+  "kind": "pass",
+  "recall": 0.8,
+  "extras": [
+   "الخياث"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056047": {
+  "key": "056047",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "لما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035012": {
+  "key": "035012",
+  "kind": "pass",
+  "recall": 0.893,
+  "extras": [
+   "من",
+   "ان",
+   "جون",
+   "تل",
+   "الكفيم",
+   "ولا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047019": {
+  "key": "047019",
+  "kind": "transcription",
+  "recall": 0.786,
+  "extras": [
+   "النولايلها",
+   "بك"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056048": {
+  "key": "056048",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "او",
+   "ابا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056049": {
+  "key": "056049",
+  "kind": "transcription",
+  "recall": 0.25,
+  "extras": [
+   "كلنا",
+   "لو",
+   "ولا",
+   "حبين"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056050": {
+  "key": "056050",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "لما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047020": {
+  "key": "047020",
+  "kind": "pass",
+  "recall": 0.926,
+  "extras": [
+   "الاول"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056051": {
+  "key": "056051",
+  "kind": "pass",
+  "recall": 0.8,
+  "extras": [
+   "عيوي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035013": {
+  "key": "035013",
+  "kind": "pass",
+  "recall": 0.964,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056052": {
+  "key": "056052",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056053": {
+  "key": "056053",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "ليون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056054": {
+  "key": "056054",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047021": {
+  "key": "047021",
+  "kind": "pass",
+  "recall": 0.917,
+  "extras": [
+   "قاعدوا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056055": {
+  "key": "056055",
+  "kind": "transcription",
+  "recall": 0.0,
+  "extras": [
+   "فنشاري",
+   "بو",
+   "نسول",
+   "بليب"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056056": {
+  "key": "056056",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035014": {
+  "key": "035014",
+  "kind": "transcription",
+  "recall": 0.778,
+  "extras": [
+   "الا",
+   "تدرون",
+   "ينبقوا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056057": {
+  "key": "056057",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047022": {
+  "key": "047022",
+  "kind": "pass",
+  "recall": 0.9,
+  "extras": [
+   "وتكضع"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056058": {
+  "key": "056058",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056059": {
+  "key": "056059",
+  "kind": "pass",
+  "recall": 0.8,
+  "extras": [
+   "هو",
+   "ان",
+   "كود"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047023": {
+  "key": "047023",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035015": {
+  "key": "035015",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "اين"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056060": {
+  "key": "056060",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047024": {
+  "key": "047024",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035016": {
+  "key": "035016",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056061": {
+  "key": "056061",
+  "kind": "pass",
+  "recall": 0.889,
+  "extras": [
+   "هلا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047025": {
+  "key": "047025",
+  "kind": "pass",
+  "recall": 0.938,
+  "extras": [
+   "اذباري",
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035017": {
+  "key": "035017",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035018": {
+  "key": "035018",
+  "kind": "pass",
+  "recall": 0.882,
+  "extras": [
+   "سقلتون",
+   "لاحيم",
+   "كوبا",
+   "ان",
+   "ونزلون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056062": {
+  "key": "056062",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "بقب",
+   "توم",
+   "نشاتلون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047026": {
+  "key": "047026",
+  "kind": "pass",
+  "recall": 0.933,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056063": {
+  "key": "056063",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056064": {
+  "key": "056064",
+  "kind": "transcription",
+  "recall": 0.6,
+  "extras": [
+   "حنزاد",
+   "رود"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047027": {
+  "key": "047027",
+  "kind": "pass",
+  "recall": 0.857,
+  "extras": [
+   "الملاقات"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056065": {
+  "key": "056065",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "فقاما",
+   "فضل",
+   "تنتفك"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047028": {
+  "key": "047028",
+  "kind": "pass",
+  "recall": 0.8,
+  "extras": [
+   "بواله"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035019": {
+  "key": "035019",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056066": {
+  "key": "056066",
+  "kind": "transcription",
+  "recall": 0.0,
+  "extras": [
+   "بالنعلم",
+   "ورمد"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035020": {
+  "key": "035020",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "علي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056067": {
+  "key": "056067",
+  "kind": "transcription",
+  "recall": 0.333,
+  "extras": [
+   "والناس",
+   "نوم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056068": {
+  "key": "056068",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035021": {
+  "key": "035021",
+  "kind": "transcription",
+  "recall": 0.25,
+  "extras": [
+   "ولوضن"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047029": {
+  "key": "047029",
+  "kind": "pass",
+  "recall": 0.818,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035022": {
+  "key": "035022",
+  "kind": "pass",
+  "recall": 0.875,
+  "extras": [
+   "رمي",
+   "رم",
+   "ما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047030": {
+  "key": "047030",
+  "kind": "pass",
+  "recall": 0.917,
+  "extras": [
+   "فلا",
+   "رفتوا",
+   "انهم",
+   "عاما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056069": {
+  "key": "056069",
+  "kind": "transcription",
+  "recall": 0.714,
+  "extras": [
+   "ارزل",
+   "تمو",
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056070": {
+  "key": "056070",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [
+   "الله",
+   "جن",
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035023": {
+  "key": "035023",
+  "kind": "transcription",
+  "recall": 0.5,
+  "extras": [
+   "نبيض"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047031": {
+  "key": "047031",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "انكم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035024": {
+  "key": "035024",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [
+   "علي"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056071": {
+  "key": "056071",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056072": {
+  "key": "056072",
+  "kind": "transcription",
+  "recall": 0.667,
+  "extras": [
+   "تنوع",
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047032": {
+  "key": "047032",
+  "kind": "pass",
+  "recall": 0.905,
+  "extras": [
+   "ربك",
+   "مل",
+   "لا",
+   "وس",
+   "عاما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035025": {
+  "key": "035025",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "و",
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056073": {
+  "key": "056073",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056074": {
+  "key": "056074",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "فسم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035026": {
+  "key": "035026",
+  "kind": "pass",
+  "recall": 0.857,
+  "extras": [
+   "اخطل"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047033": {
+  "key": "047033",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "يا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056075": {
+  "key": "056075",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035027": {
+  "key": "035027",
+  "kind": "pass",
+  "recall": 0.909,
+  "extras": [
+   "جنابي",
+   "دن"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056076": {
+  "key": "056076",
+  "kind": "pass",
+  "recall": 0.8,
+  "extras": [
+   "الله"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047034": {
+  "key": "047034",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056077": {
+  "key": "056077",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "ان"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056078": {
+  "key": "056078",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056079": {
+  "key": "056079",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047035": {
+  "key": "047035",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [
+   "فناتهن"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035028": {
+  "key": "035028",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056080": {
+  "key": "056080",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056081": {
+  "key": "056081",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "افاب"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047036": {
+  "key": "047036",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "اموا",
+   "بيس"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056082": {
+  "key": "056082",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "و"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056083": {
+  "key": "056083",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "بلوك"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035029": {
+  "key": "035029",
+  "kind": "pass",
+  "recall": 0.938,
+  "extras": [
+   "نيتين"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056084": {
+  "key": "056084",
+  "kind": "cut_defect",
+  "recall": 1.0,
+  "extras": [
+   "اذا"
+  ],
+  "leak_prev": [
+   "اذا"
+  ],
+  "leak_next": []
+ },
+ "047037": {
+  "key": "047037",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [
+   "فا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056085": {
+  "key": "056085",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "047038": {
+  "key": "047038",
+  "kind": "pass",
+  "recall": 0.931,
+  "extras": [
+   "لتم",
+   "فيكم",
+   "ما"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035030": {
+  "key": "035030",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "ليوا",
+   "افتياهم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056086": {
+  "key": "056086",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056087": {
+  "key": "056087",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035031": {
+  "key": "035031",
+  "kind": "pass",
+  "recall": 0.938,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056088": {
+  "key": "056088",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "وبيد"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056089": {
+  "key": "056089",
+  "kind": "transcription",
+  "recall": 0.75,
+  "extras": [
+   "تعرفوا",
+   "حانوا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056090": {
+  "key": "056090",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035032": {
+  "key": "035032",
+  "kind": "pass",
+  "recall": 0.952,
+  "extras": [
+   "وقتنصي",
+   "دون"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056091": {
+  "key": "056091",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056092": {
+  "key": "056092",
+  "kind": "pass",
+  "recall": 0.833,
+  "extras": [
+   "ضعليد"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056093": {
+  "key": "056093",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035033": {
+  "key": "035033",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056094": {
+  "key": "056094",
+  "kind": "transcription",
+  "recall": 0.0,
+  "extras": [
+   "وتنسل",
+   "يدن",
+   "جاري"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056095": {
+  "key": "056095",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "056096": {
+  "key": "056096",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "من"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035034": {
+  "key": "035034",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035035": {
+  "key": "035035",
+  "kind": "pass",
+  "recall": 0.929,
+  "extras": [
+   "دقوب"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035036": {
+  "key": "035036",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [
+   "فيا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035037": {
+  "key": "035037",
+  "kind": "pass",
+  "recall": 0.88,
+  "extras": [
+   "عمي",
+   "لكم"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035038": {
+  "key": "035038",
+  "kind": "pass",
+  "recall": 1.0,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035039": {
+  "key": "035039",
+  "kind": "pass",
+  "recall": 0.875,
+  "extras": [
+   "مع",
+   "موين",
+   "مقطه"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035040": {
+  "key": "035040",
+  "kind": "pass",
+  "recall": 0.939,
+  "extras": [
+   "كل",
+   "ام",
+   "لهم",
+   "شلقوا",
+   "في",
+   "السماوات"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035041": {
+  "key": "035041",
+  "kind": "pass",
+  "recall": 0.947,
+  "extras": [],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035042": {
+  "key": "035042",
+  "kind": "pass",
+  "recall": 0.842,
+  "extras": [
+   "جا",
+   "لا",
+   "ان",
+   "حذل",
+   "من",
+   "اسيك"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035043": {
+  "key": "035043",
+  "kind": "pass",
+  "recall": 0.923,
+  "extras": [
+   "لا"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035044": {
+  "key": "035044",
+  "kind": "pass",
+  "recall": 0.867,
+  "extras": [
+   "فيا",
+   "نمكوه",
+   "مش",
+   "لور"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ },
+ "035045": {
+  "key": "035045",
+  "kind": "pass",
+  "recall": 0.88,
+  "extras": [
+   "مصر",
+   "اضل"
+  ],
+  "leak_prev": [],
+  "leak_next": []
+ }
+}
