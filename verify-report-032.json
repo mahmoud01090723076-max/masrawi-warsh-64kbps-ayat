@@ -1,0 +1,355 @@
+{
+ "surah": 32,
+ "name_ar": "السجدة",
+ "riwaya": "ورش عن نافع",
+ "reciter": "أحمد عيسى المعصراوي — الجمع الصوتي (إعداد ومراجعة عبدالفتاح مصطفى هيكل)",
+ "counting": "hafs boundaries (6236 ayahs) applied to the warsh text",
+ "files": 31,
+ "master": "archive.org item almasrawi-qiraat-warsh (604 pages)",
+ "pages": [
+  411,
+  551
+ ],
+ "span_s": 703.122,
+ "sum_mp3_s": 703.126,
+ "duration_diff_s": 0.004,
+ "duration_tolerance_s": 0.826,
+ "gaps_between_files_s": [
+  0.0,
+  0.0
+ ],
+ "lufs_range": [
+  -19.01,
+  -18.98
+ ],
+ "max_true_peak_dbtp": -9.87,
+ "clipped_samples": 0,
+ "zero_byte_files": [],
+ "count_gate": {
+  "files": 31,
+  "expected": 31,
+  "ok": true
+ },
+ "relative_timeline": "seconds from the first sample of Page_411.mp3",
+ "start_s_relative": 937.5941,
+ "end_s_relative": 1640.7161,
+ "continuous_madd_cuts": [],
+ "verify": {
+  "checked": 31,
+  "pass": 31,
+  "cut_defects": 0,
+  "flags": []
+ },
+ "per_file": [
+  {
+   "key": "032000",
+   "dur": 6.021,
+   "lufs": -19.0,
+   "tp": -10.87,
+   "clip": 0,
+   "start": 937.5941,
+   "end": 943.6154,
+   "kind": "basmalah"
+  },
+  {
+   "key": "032001",
+   "dur": 4.84,
+   "lufs": -19.01,
+   "tp": -12.79,
+   "clip": 0,
+   "start": 943.6154,
+   "end": 948.455,
+   "kind": "ayah"
+  },
+  {
+   "key": "032002",
+   "dur": 11.528,
+   "lufs": -18.99,
+   "tp": -11.53,
+   "clip": 0,
+   "start": 948.455,
+   "end": 959.9832,
+   "kind": "ayah"
+  },
+  {
+   "key": "032003",
+   "dur": 28.47,
+   "lufs": -19.01,
+   "tp": -10.07,
+   "clip": 0,
+   "start": 959.9832,
+   "end": 988.4535,
+   "kind": "ayah"
+  },
+  {
+   "key": "032004",
+   "dur": 35.529,
+   "lufs": -19.01,
+   "tp": -10.79,
+   "clip": 0,
+   "start": 988.4535,
+   "end": 1023.9828,
+   "kind": "ayah"
+  },
+  {
+   "key": "032005",
+   "dur": 28.75,
+   "lufs": -18.99,
+   "tp": -10.65,
+   "clip": 0,
+   "start": 1023.9828,
+   "end": 1052.7324,
+   "kind": "ayah"
+  },
+  {
+   "key": "032006",
+   "dur": 10.99,
+   "lufs": -19.01,
+   "tp": -10.36,
+   "clip": 0,
+   "start": 1052.7324,
+   "end": 1063.7224,
+   "kind": "ayah"
+  },
+  {
+   "key": "032007",
+   "dur": 19.501,
+   "lufs": -19.01,
+   "tp": -10.74,
+   "clip": 0,
+   "start": 1063.7224,
+   "end": 1083.2231,
+   "kind": "ayah"
+  },
+  {
+   "key": "032008",
+   "dur": 16.672,
+   "lufs": -19.0,
+   "tp": -11.12,
+   "clip": 0,
+   "start": 1083.2231,
+   "end": 1099.8952,
+   "kind": "ayah"
+  },
+  {
+   "key": "032009",
+   "dur": 23.666,
+   "lufs": -19.01,
+   "tp": -10.61,
+   "clip": 0,
+   "start": 1099.8952,
+   "end": 1123.5615,
+   "kind": "ayah"
+  },
+  {
+   "key": "032010",
+   "dur": 30.231,
+   "lufs": -18.99,
+   "tp": -11.18,
+   "clip": 0,
+   "start": 1123.5615,
+   "end": 1153.7927,
+   "kind": "ayah"
+  },
+  {
+   "key": "032011",
+   "dur": 15.949,
+   "lufs": -19.0,
+   "tp": -10.24,
+   "clip": 0,
+   "start": 1153.7927,
+   "end": 1169.7415,
+   "kind": "ayah"
+  },
+  {
+   "key": "032012",
+   "dur": 33.01,
+   "lufs": -19.01,
+   "tp": -10.69,
+   "clip": 0,
+   "start": 1169.7415,
+   "end": 1202.7515,
+   "kind": "ayah"
+  },
+  {
+   "key": "032013",
+   "dur": 31.424,
+   "lufs": -19.0,
+   "tp": -11.13,
+   "clip": 0,
+   "start": 1202.7515,
+   "end": 1234.1751,
+   "kind": "ayah"
+  },
+  {
+   "key": "032014",
+   "dur": 30.84,
+   "lufs": -19.0,
+   "tp": -10.31,
+   "clip": 0,
+   "start": 1234.1751,
+   "end": 1265.015,
+   "kind": "ayah"
+  },
+  {
+   "key": "032015",
+   "dur": 29.169,
+   "lufs": -19.01,
+   "tp": -11.0,
+   "clip": 0,
+   "start": 1265.015,
+   "end": 1294.1837,
+   "kind": "ayah"
+  },
+  {
+   "key": "032016",
+   "dur": 24.3,
+   "lufs": -18.99,
+   "tp": -10.79,
+   "clip": 0,
+   "start": 1294.1837,
+   "end": 1318.4834,
+   "kind": "ayah"
+  },
+  {
+   "key": "032017",
+   "dur": 26.909,
+   "lufs": -19.01,
+   "tp": -12.05,
+   "clip": 0,
+   "start": 1318.4834,
+   "end": 1345.3923,
+   "kind": "ayah"
+  },
+  {
+   "key": "032018",
+   "dur": 15.889,
+   "lufs": -19.01,
+   "tp": -10.88,
+   "clip": 0,
+   "start": 1345.3923,
+   "end": 1361.2812,
+   "kind": "ayah"
+  },
+  {
+   "key": "032019",
+   "dur": 26.689,
+   "lufs": -19.0,
+   "tp": -11.0,
+   "clip": 0,
+   "start": 1361.2812,
+   "end": 1387.9705,
+   "kind": "ayah"
+  },
+  {
+   "key": "032020",
+   "dur": 47.442,
+   "lufs": -19.01,
+   "tp": -10.91,
+   "clip": 0,
+   "start": 1387.9705,
+   "end": 1435.4127,
+   "kind": "ayah"
+  },
+  {
+   "key": "032021",
+   "dur": 18.957,
+   "lufs": -19.01,
+   "tp": -10.56,
+   "clip": 0,
+   "start": 1435.4127,
+   "end": 1454.3696,
+   "kind": "ayah"
+  },
+  {
+   "key": "032022",
+   "dur": 27.148,
+   "lufs": -19.0,
+   "tp": -10.81,
+   "clip": 0,
+   "start": 1454.3696,
+   "end": 1481.5179,
+   "kind": "ayah"
+  },
+  {
+   "key": "032023",
+   "dur": 27.403,
+   "lufs": -19.01,
+   "tp": -10.42,
+   "clip": 0,
+   "start": 1481.5179,
+   "end": 1508.9206,
+   "kind": "ayah"
+  },
+  {
+   "key": "032024",
+   "dur": 24.33,
+   "lufs": -19.0,
+   "tp": -10.64,
+   "clip": 0,
+   "start": 1508.9206,
+   "end": 1533.2503,
+   "kind": "ayah"
+  },
+  {
+   "key": "032025",
+   "dur": 13.614,
+   "lufs": -18.98,
+   "tp": -11.22,
+   "clip": 0,
+   "start": 1533.2503,
+   "end": 1546.8644,
+   "kind": "ayah"
+  },
+  {
+   "key": "032026",
+   "dur": 26.116,
+   "lufs": -19.01,
+   "tp": -10.79,
+   "clip": 0,
+   "start": 1546.8644,
+   "end": 1572.98,
+   "kind": "ayah"
+  },
+  {
+   "key": "032027",
+   "dur": 26.061,
+   "lufs": -19.0,
+   "tp": -10.46,
+   "clip": 0,
+   "start": 1572.98,
+   "end": 1599.0408,
+   "kind": "ayah"
+  },
+  {
+   "key": "032028",
+   "dur": 11.175,
+   "lufs": -19.0,
+   "tp": -9.87,
+   "clip": 0,
+   "start": 1599.0408,
+   "end": 1610.2154,
+   "kind": "ayah"
+  },
+  {
+   "key": "032029",
+   "dur": 17.266,
+   "lufs": -19.0,
+   "tp": -11.31,
+   "clip": 0,
+   "start": 1610.2154,
+   "end": 1627.4812,
+   "kind": "ayah"
+  },
+  {
+   "key": "032030",
+   "dur": 13.235,
+   "lufs": -19.01,
+   "tp": -11.07,
+   "clip": 0,
+   "start": 1627.4812,
+   "end": 1640.7161,
+   "kind": "ayah"
+  }
+ ]
+}
